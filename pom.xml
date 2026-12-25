@@ -88,7 +88,7 @@
             <plugin>
             <groupId>org.openapitools.openapidiff</groupId>
             <artifactId>openapi-diff-maven</artifactId>
-            <version>2.1.7</version> <executions>
+            <version>2.1.8</version> <executions>
                 <execution>
                     <id>validate-openapi-drift</id>
                     <phase>verify</phase>
